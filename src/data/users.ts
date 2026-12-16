@@ -1,0 +1,48 @@
+import { User } from '../types/user';
+
+export const mockUsers: User[] = [
+  {
+    id: 'u1',
+    username: 'aurora.design',
+    name: 'Aurora Lane',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop',
+    bio: 'Designing calm digital moments.',
+    followers: 12840,
+    following: 361,
+    isFollowing: false,
+    isOnline: true,
+  },
+  {
+    id: 'u2',
+    username: 'noah.codes',
+    name: 'Noah Carter',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop',
+    bio: 'Mobile engineer. Coffee-first workflows.',
+    followers: 8421,
+    following: 208,
+    isFollowing: true,
+    isOnline: false,
+  },
+  {
+    id: 'u3',
+    username: 'lina.travels',
+    name: 'Lina Brooks',
+    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop',
+    bio: 'City walks, golden hour, and good playlists.',
+    followers: 22110,
+    following: 544,
+    isFollowing: false,
+    isOnline: true,
+  },
+  {
+    id: 'u4',
+    username: 'studio.moss',
+    name: 'Moss Studio',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop',
+    bio: 'Creative studio for visual stories.',
+    followers: 5300,
+    following: 120,
+    isFollowing: false,
+    isOnline: false,
+  },
+];
